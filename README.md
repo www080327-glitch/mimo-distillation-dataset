@@ -21,7 +21,7 @@ shasum -a 256 -c SHA256SUMS
 
 每个版本对应一个数据快照。
 
-当前发布中的可重新授权原创汇编、schema、文档和工具采用 [Apache 2.0 基础条款 + No Claude 附加条款](LICENSE-NO-CLAUDE)，详见 [NOTICE](NOTICE)。第三方媒体依各记录的来源许可和署名（例如公共领域或 CC0），不改为 Apache 2.0。该许可不扩展任何上游权利，也不声称自动生成内容一定享有著作权。
+当前发布中的可重新授权原创汇编、schema、文档和工具采用 [No Claude 2.0](LICENSE-NO-CLAUDE)，详见 [NOTICE](NOTICE)。第三方媒体依各记录的来源许可和署名（例如公共领域或 CC0），不改为 Apache 2.0。该许可不扩展任何上游权利，也不声称自动生成内容一定享有著作权。
 
 ## English
 
