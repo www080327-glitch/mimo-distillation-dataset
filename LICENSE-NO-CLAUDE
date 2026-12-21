@@ -1,0 +1,67 @@
+# Apache 2.0–based terms with No Claude — mimo-distillation-dataset
+
+This is a custom, source-available outbound license for the covered first-party portion of the current source distribution. It is not a standard Apache-2.0 license and is not a noncommercial restriction.
+
+**Covered first-party portion:** only the original, copyrightable compilation, project-authored schema, docs, and tools to the extent controlled by the publishing rights holders. No restriction is imposed on public-domain/CC0 material, external media or data, model/API software or weights, independently licensed outputs, or material in which the publisher lacks copyright. No new claim is made to copyright in machine-generated content. Per-record and release-specific source notices and previous grants remain intact.
+
+For this portion, the copyright owners grant the copyright and patent permissions provided in the unmodified Apache License, Version 2.0 in `LICENSE`, subject to all of its conditions and the No Claude exclusion below. That Apache text is retained as the base text; it is not a second, unconditional offer for newly granted rights in the covered portion. In the event of a conflict, the exclusion limits only this new grant. Preserve this addendum on redistribution of the covered portion. The definitions and limitations in the exclusion apply to this grant for the covered portion only; they do not amend an upstream license or any prior Apache, MIT, or other grant. Previously licensed copies, tags, and releases are unchanged. All downstream rights separately obtained from other licensors remain unaffected.
+
+No Claude exclusion adapted from The Shop's MITNC-1.0, LICENSE Git blob 52c7eee9b8e8f71d992f3824ba33809580a2261d (https://github.com/the-shop/mitnc). "Work" below means only the covered first-party portion identified here.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
